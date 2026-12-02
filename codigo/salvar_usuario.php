@@ -1,4 +1,3 @@
-
 <?php
 require_once "conexao.php";
 
@@ -7,14 +6,12 @@ $email = $_POST['email'];
 $senha = $_POST['senha'];
 
 $tipo_usuario = "usuario";
-
 $senha_nova = password_hash($senha, PASSWORD_DEFAULT);
 
 $nome_arquivo = $_FILES['foto']['name'];
 $caminho_temporario = $_FILES['foto']['tmp_name'];
 
 $extensao = pathinfo($nome_arquivo, PATHINFO_EXTENSION);
-
 $novo_nome = uniqid() . "." . $extensao;
 
 $caminho_destino = "imagem_usuario/" . $novo_nome;
@@ -28,4 +25,3 @@ mysqli_query($conexao, $sql);
 
 header("Location: index.php");
 exit();
-?>
