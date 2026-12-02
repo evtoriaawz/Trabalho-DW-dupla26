@@ -5,14 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Adote um Amigo</title>
-    <style>
-
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adote um Amigo</title>
 
     <style>
         body {
@@ -24,10 +16,12 @@
 
         h1 {
             color: #218c80;
+            text-align: center;
         }
 
         h2 {
             color: #333;
+            text-align: center;
         }
 
         form {
@@ -37,6 +31,7 @@
             padding: 25px;
             border-radius: 10px;
             box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
         }
 
         input {
@@ -64,8 +59,9 @@
         }
 
         a {
-            color: #144e47ff;
+            color: #144e47;
             text-decoration: none;
+            text-align: center;
         }
 
         a:hover {
