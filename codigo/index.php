@@ -9,7 +9,7 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #b2e8df;
+            background-color: #cce7e3ff;
             text-align: center;
             margin-top: 100px;
         }
