@@ -1,6 +1,5 @@
-﻿ <?php
+﻿require_once "verificar_sessao.php";
 require_once "conexao.php";
-require_once "verificar_sessao.php";
 
 $nome = $_POST['nome'];
 $especie = $_POST['especie'];
