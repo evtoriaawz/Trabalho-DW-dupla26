@@ -64,7 +64,7 @@
         }
 
         a {
-            color: #218c80;
+            color: #144e47ff;
             text-decoration: none;
         }
 
