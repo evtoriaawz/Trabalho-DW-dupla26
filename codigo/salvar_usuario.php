@@ -27,4 +27,5 @@ VALUES ('$nome', '$email', '$senha_nova', '$novo_nome', '$tipo_usuario')";
 mysqli_query($conexao, $sql);
 
 header("Location: index.php");
+exit();
 ?>
