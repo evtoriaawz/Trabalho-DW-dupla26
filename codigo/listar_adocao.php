@@ -22,20 +22,14 @@ $resultado = mysqli_query($conexao, $sql);
     <br><br>
 
     <?php
-    while ($animal = mysqli_fetch_array($resultado)) {
+    while ($adocao = mysqli_fetch_array($resultado)) {
     ?>
 
-        <h2><?php echo $animal['nome']; ?></h2>
+        <h2><?php echo $adocao['data_adocao']; ?></h2> 
 
-        <p>Espécie: <?php echo $animal['especie']; ?></p>
+        <p>Data de adoção: <?php echo $adocao['data_adocao']; ?></p>
 
-        <p>Idade: <?php echo $animal['idade']; ?> meses</p>
-
-        <p>Sexo: <?php echo $animal['sexo']; ?></p>
-
-        <p><?php echo $animal['descricao']; ?></p>
-
-        <img src="imagem_animal/<?php echo $animal['foto']; ?>" width="150">
+        <p>Situação: <?php echo $adocao['situacao']; ?></p>
 
         <hr>
 
