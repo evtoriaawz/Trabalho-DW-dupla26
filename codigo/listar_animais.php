@@ -1,4 +1,3 @@
-
 <?php
 require_once "conexao.php";
 require_once "verificar_sessao.php";
@@ -6,7 +5,6 @@ require_once "verificar_sessao.php";
 $sql = "SELECT * FROM animal WHERE situacao = 'Disponível'";
 $resultado = mysqli_query($conexao, $sql);
 ?>
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
