@@ -1,9 +1,12 @@
-
 <?php
-require_once "conexao.php";
 require_once "verificar_sessao.php";
+require_once "conexao.php";
 
-$pesquisa = $_GET['pesquisa'];
+$pesquisa = "";
+
+if (isset($_GET['pesquisa'])) {
+    $pesquisa = $_GET['pesquisa'];
+}
 
 $sql = "SELECT * FROM animal
 WHERE nome LIKE '%$pesquisa%'
