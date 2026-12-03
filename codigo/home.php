@@ -7,6 +7,65 @@ require_once "verificar_sessao.php";
 <head>
     <meta charset="UTF-8">
     <title>Adote um Amigo</title>
+    <style>
+        
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cce7e3ff;
+    text-align: center;
+    margin: 0;
+    padding: 50px 20px;
+}
+
+h1 {
+    color: #218c80;
+    font-size: 36px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 30px;
+}
+
+p {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.menu {
+    background-color: white;
+    width: 320px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    display: block;
+    background-color: #55bfae;
+    color: white;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #218c80;
+}
+
+.menu .sair {
+    background-color: #777;
+}
+
+.menu .sair:hover {
+    background-color: #444;
+}
+
+    </style>
 </head>
 <body>
 
